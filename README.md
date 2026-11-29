@@ -12,7 +12,9 @@ samples/ folder and hashes_reference.csv
 
 ## How to run
 python triage.py
-python triage.py ../samples
+python triage.py samples
+python triage.py samples -r samples/hashes_reference.csv -o reports
+
 
 ## Output
 The CSV file labeled report shows important information like the SHA256 key and whether or not the key is known or not, and what to do, such as if its a low priority or a review is required.
