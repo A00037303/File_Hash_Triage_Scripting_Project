@@ -25,10 +25,11 @@ HEX_DIGITS = set("0123456789abcdef")
 SKIP_CSV = ["hashes_reference.csv"]
 
 # Max size difference (bytes) for flagging a possible modified copy.
-# A judgement call, not a proven value.
+# This is an arbitrary number I picked to fit the work in the brief
 NEAR_SIZE_BYTES = 5
 
 # status -> (priority label, sort order). Lower sort order is shown first.
+# All files will be given error at the start, and then sorted into unknown or known from there
 PRIORITY = {"ERROR": ("CHECK", 0), "UNKNOWN": ("REVIEW", 1), "KNOWN": ("LOW", 2)}
 
 
@@ -404,4 +405,3 @@ def main():
 # Only run main() when the file is executed directly
 if __name__ == "__main__":
     main()
-
